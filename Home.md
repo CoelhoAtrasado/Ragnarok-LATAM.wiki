@@ -7,6 +7,6 @@ Bem-vindo ao Ragnarok Online LATAM!
 1. Introdução
 2. 
 3. Classes
-4. Quests
+4. [Quests](https://github.com/CoelhoAtrasado/Ragnarok-LATAM/wiki/Quests)
 5.
 
