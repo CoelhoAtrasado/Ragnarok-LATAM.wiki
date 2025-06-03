@@ -17,17 +17,17 @@ Página criada com intuito de servir de guia para Quests
 
 2. Mate monstros e recolha os seguintes itens para entrega-los ao Líder dos Templarios:
 
-* **SET 1:** 10 [lampião](https://www.divine-pride.net/database/item/1041/lantern); 10 [mandíbula horrenda](https://www.divine-pride.net/database/item/958/horrendous-mouth); 10 [bandagem estragada](https://www.divine-pride.net/database/item/930/rotten-bandage); 10 [zé-lanterna](https://www.divine-pride.net/database/item/1062/jack-o-pumpkin)
+* **SET 1:** 10 [Lampião](https://www.divine-pride.net/database/item/1041/lantern); 10 [Mandíbula Horrenda](https://www.divine-pride.net/database/item/958/horrendous-mouth); 10 [Bandagem Estragada](https://www.divine-pride.net/database/item/930/rotten-bandage); 10 [Zé-lanterna](https://www.divine-pride.net/database/item/1062/jack-o-pumpkin)
 
-* **SET 2:** 10 [unha apodrecida](https://www.divine-pride.net/database/item/957/decayed-nail); 10 [escama fétida](https://www.divine-pride.net/database/item/959/stinky-scale); 10 [uniforme velho de presidiário](https://www.divine-pride.net/database/item/1099/worn-out-prison-uniform); 10 [trança](https://www.divine-pride.net/database/item/901/daenggie)
+* **SET 2:** 10 [Unha Apodrecida](https://www.divine-pride.net/database/item/957/decayed-nail); 10 [Escama Fétida](https://www.divine-pride.net/database/item/959/stinky-scale); 10 [Uniforme Velho de Presidiário](https://www.divine-pride.net/database/item/1099/worn-out-prison-uniform); 10 [Trança](https://www.divine-pride.net/database/item/901/daenggie)
 
-* **SET 3:** 10 [osso](https://www.divine-pride.net/database/item/932/skeleton-bone); 10 [garra de orc](https://www.divine-pride.net/database/item/1043/orc-claw); 10 [algemas](https://www.divine-pride.net/database/item/1098/manacles); 10 [trança curta](https://www.divine-pride.net/database/item/1094/short-daenggie)
+* **SET 3:** 10 [Osso](https://www.divine-pride.net/database/item/932/skeleton-bone); 10 [Garra de Orc](https://www.divine-pride.net/database/item/1043/orc-claw); 10 [Algemas](https://www.divine-pride.net/database/item/1098/manacles); 10 [Trança Curta](https://www.divine-pride.net/database/item/1094/short-daenggie)
 
 3. Depois de entregar os itens, fale com **Murnak Mijoul** (prt_cas 238 94). Você precisa estar usando um [Rosário](https://www.divine-pride.net/database/item/2608/rosary) ao falar com ele, e precisa usá-lo até o final da Quest. Você pode comprar um dentro da **Igreja de Prontera**
 
 ![image](https://github.com/user-attachments/assets/0ca01f85-93f9-43c1-b161-cb7668dc223d)
 
-4. Você será teleportado para uma sala cheia de monstros, e deverá chegar até o outro lado **SEM MATAR NENHUM MONSTRO**. É encorajado o uso da habilidade 
+4. Você será teleportado para uma sala cheia de monstros, e deverá chegar até o outro lado **SEM MATAR NENHUM MONSTRO**. É encorajado o uso da habilidade [Vigor](https://browiki.org/wiki/Vigor)
 
 5. A próxima etapa é um teste envolvendo várias perguntas. Para isso, encontre a **Templária** na **Igreja de Prontera** (prt_church 95 125). Ela irá fazer um set de questões (dentre três possíveis opções), e você deverá responder 8/10 corretamente para passar.
 
@@ -35,7 +35,18 @@ Página criada com intuito de servir de guia para Quests
 
 6. Sets de Perguntas
 
-7. 
+7. Após a etapa de perguntas, procure por **Bliant Piyord** no **Castelo de Prontera** para a última parte do teste (prt_cas 261 101). Ao conversar com ele, ele pedirá que você entrege 1 [Água Benta](https://www.divine-pride.net/database/item/523/holy-water) a ele, que pode ser facilmente criada por Noviços e evoluções através da habilidade [Aqua Benedicta](https://browiki.org/wiki/Aqua_Benedicta)
+
+![image](https://github.com/user-attachments/assets/c78d425f-6928-4f25-be9c-e2103400f0af)
+
+8. Depois disso, o player deverá cruzar um corredor, enfrentando hordas de monstros Mortos-Vivos dentro de 4 minutos:
+* 6 [Zumbis](https://www.divine-pride.net/database/monster/1015/zombie)
+* 3 [Esqueletos Soldado](https://www.divine-pride.net/database/monster/1028/soldier-skeleton)
+* 1 [Múmia](https://www.divine-pride.net/database/monster/1041/mummy) e 1 [Esqueleto Arqueiro](https://www.divine-pride.net/database/monster/1016/archer-skeleton)
+* 1 [Carniçal](https://www.divine-pride.net/database/monster/1036/ghoul)
+
+9. Retorne ao **Líder dos Templários** e você trocará de classe para Templário
+* Se você estiver Nível de Classe 50, receberá 12 [Poções Brancas](https://www.divine-pride.net/database/item/504/white-potion), caso contrário, receberá apenas 6
 
 # Quests de Habilidades de CLasse
 
