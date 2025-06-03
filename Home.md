@@ -1,4 +1,4 @@
-# Guia para Jogadores de Ragnarok - Iniciantes e Veteranos
+# Guia para Jogadores de Ragnarok
 Bem-vindo ao Ragnarok Online LATAM!
 
 
