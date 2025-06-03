@@ -45,7 +45,7 @@ Página criada com intuito de servir de guia para Quests
 * 1 [Múmia](https://www.divine-pride.net/database/monster/1041/mummy) e 1 [Esqueleto Arqueiro](https://www.divine-pride.net/database/monster/1016/archer-skeleton)
 * 1 [Carniçal](https://www.divine-pride.net/database/monster/1036/ghoul)
 
-9. Retorne ao **Líder dos Templários** e você trocará de classe para Templário
+9. Retorne ao **Líder dos Templários** (prt_cas 251/75) e você trocará de classe para Templário
 * Se você estiver Nível de Classe 50, receberá 12 [Poções Brancas](https://www.divine-pride.net/database/item/504/white-potion), caso contrário, receberá apenas 6
 
 # Quests de Habilidades de CLasse
