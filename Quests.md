@@ -8,7 +8,7 @@ Página criada com intuito de servir de guia para Quests
 
 No Ragnarök Online, começando como um Aprendiz, você pode mudar para uma das seis primeiras classes especializadas e três primeiras classes expandidas.                                       Depois de evoluir, você pode mudar para uma segunda classe,  e através do renascimento e outros métodos, pode continuar seu crescimento para classes mais elevadas. Mudar para classes diferentes só é possível se alcançar certas condições. Verifique as informações detalhadas, como as introduções de classe para ver descrições e condições de mudança de classe para cada uma das classes.
 
-Ao realizar as Quests de Mudança de Classe, seu personagem receberá Bônus de Classe em seus atributos. Caso troque de classe no NPC da Valquíria nas cidades, você não ganhará este bônus.
+Ao realizar as Quests de Mudança de Classe, seu personagem receberá Bônus de Classe em seus atributos. **Caso troque de classe no NPC da Valquíria nas cidades, você não ganhará este bônus.**
 
 ## Espadachim e Evoluções
 ### Templário (2-2)
