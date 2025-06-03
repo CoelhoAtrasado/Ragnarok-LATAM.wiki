@@ -5,6 +5,39 @@ Página criada com intuito de servir de guia para Quests
 # Quests de Equipamentos
 
 # Quests de Mudança de Classe
+## Espadachim e Evoluções
+### Templário (2-2)
+
+**Requerimentos**
+* **Nível de Classe: 40**
+
+1. Vá para o **Castelo de Prontera**, localizado no portal ao norte da cidade. Para começar a Quest, você deve encontrar o **Líder dos Templários** (prt_cas 251 75). Assim que falar com ele, ele pedirá para você trazer um set de itens, que pode variar dentre três opções.
+
+![image](https://github.com/user-attachments/assets/376c8631-d40b-43b6-a5ed-213c6c843068)
+
+2. Mate monstros e recolha os seguintes itens para entrega-los ao Líder dos Templarios:
+
+* **SET 1:** 10 [lampião](https://www.divine-pride.net/database/item/1041/lantern); 10 [mandíbula horrenda](https://www.divine-pride.net/database/item/958/horrendous-mouth); 10 [bandagem estragada](https://www.divine-pride.net/database/item/930/rotten-bandage); 10 [zé-lanterna](https://www.divine-pride.net/database/item/1062/jack-o-pumpkin)
+
+* **SET 2:** 10 [unha apodrecida](https://www.divine-pride.net/database/item/957/decayed-nail); 10 [escama fétida](https://www.divine-pride.net/database/item/959/stinky-scale); 10 [uniforme velho de presidiário](https://www.divine-pride.net/database/item/1099/worn-out-prison-uniform); 10 [trança](https://www.divine-pride.net/database/item/901/daenggie)
+
+* **SET 3:** 10 [osso](https://www.divine-pride.net/database/item/932/skeleton-bone); 10 [garra de orc](https://www.divine-pride.net/database/item/1043/orc-claw); 10 [algemas](https://www.divine-pride.net/database/item/1098/manacles); 10 [trança curta](https://www.divine-pride.net/database/item/1094/short-daenggie)
+
+3. Depois de entregar os itens, fale com **Murnak Mijoul** (prt_cas 238 94). Você precisa estar usando um [Rosário](https://www.divine-pride.net/database/item/2608/rosary) ao falar com ele, e precisa usá-lo até o final da Quest. Você pode comprar um dentro da **Igreja de Prontera**
+
+![image](https://github.com/user-attachments/assets/0ca01f85-93f9-43c1-b161-cb7668dc223d)
+
+4. Você será teleportado para uma sala cheia de monstros, e deverá chegar até o outro lado **SEM MATAR NENHUM MONSTRO**. É encorajado o uso da habilidade 
+
+5. A próxima etapa é um teste envolvendo várias perguntas. Para isso, encontre a **Templária** na **Igreja de Prontera** (prt_church 95 125). Ela irá fazer um set de questões (dentre três possíveis opções), e você deverá responder 8/10 corretamente para passar.
+
+![image](https://github.com/user-attachments/assets/adf0ac51-745e-4d77-884a-79f36592bf13)
+
+6. Sets de Perguntas
+
+7. 
+
+# Quests de Habilidades de CLasse
 
 # Quest de Renascimento (Reborn)
 "Após uma vida de batalhas, um herói precisa repousar. 
