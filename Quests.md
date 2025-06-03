@@ -51,10 +51,12 @@ Antes de começar sua jornada para o renascimento, você **DEVERÁ** estar cumpr
 
 ![image](https://github.com/user-attachments/assets/d3d1eeea-d863-4b74-a039-09809ec5bba2)
 
-6. Seu personagem será teleportado. Siga até a Valquíria e fale com ela. (valkyrie 48 86)
+6. Seu personagem será teleportado para o Templo das Valquírias. Siga até a Valquíria e fale com ela. (valkyrie 48 86)
 
 ![image](https://github.com/user-attachments/assets/40ed45b8-db41-43b7-b26f-90ab85dc5d86)
 
+7. Depois de falar com a Valquíria, o Renascimento estará completo e você será levado à cidade como um Aprendiz T.
+ 
 **CASO NÃO CUMPRA ALGUM DOS REQUISITOS, VOCÊ VOLTARÁ AO LIVRO DE YMIR**
 
 
