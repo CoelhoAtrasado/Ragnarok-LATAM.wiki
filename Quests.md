@@ -1,6 +1,19 @@
 Página criada com intuito de servir de guia para Quests
 
-# Quests de Armas 
+# Quests de Armas
+
+# Quests de Acesso
+## Quest de Acesso - Ilha Tartaruga
+
+1. Entre na pousada ao norte de Alberta (alberta 65/233) e siga para a sala na direita
+
+2. Fale com o **Vovô Tartaruga** (alberta_in 23/104) e escolha "Como posso chegar lá?"
+
+![image](https://github.com/user-attachments/assets/199d911e-3886-46f0-a8e7-392d777bc7eb)
+
+3. Fale com o **Marinheiro** no porto de Alberta (alberta 247/119) e escolha "Como posso chegar lá?". Ele te oferecerá transporte para a Ilha Tartaruga por 10.000 zenys.
+
+![image](https://github.com/user-attachments/assets/23856fab-0562-4348-a169-b1efde2cf0f2)
 
 # Quests de Equipamentos
 
