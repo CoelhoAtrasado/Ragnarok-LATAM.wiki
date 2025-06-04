@@ -66,7 +66,31 @@ Ao realizar as Quests de Mudança de Classe, seu personagem receberá Bônus de 
 9. Retorne ao **Líder dos Templários** (prt_cas 251/75) e você trocará de classe para Templário
 * Se você estiver Nível de Classe 50, receberá 12 [Poções Brancas](https://www.divine-pride.net/database/item/504/white-potion), caso contrário, receberá apenas 6
 
-# Quests de Habilidades de CLasse
+# Quests de Habilidades de Classe
+## Espadachim e Evoluções
+### Templário
+#### Submissão
+
+1. Fale com **Ford** em **Geffen** (geffen 110/118)
+
+![image](https://github.com/user-attachments/assets/852d3ab0-0319-4c53-b4de-ff9571c263be)
+
+2. Com uma [Poção Vermelha](https://www.divine-pride.net/database/item/501/red-potion) no inventário, fale com o **Soldado** nos **Campos de Geffen** (gef_fild13 297/242)
+
+![image](https://github.com/user-attachments/assets/b8fee41a-eeae-48b3-adda-16978c505786)
+
+3. Retorne a Ford, e agora procure o **Pastor** na **Igreja de Prontera** (/prt_church 87/127). Ele pedirá para entregar os seguintes itens:
+* 20 [Muco Pegajoso](https://www.divine-pride.net/database/item/938/sticky-mucus)
+* 3 [Garrafa Vazia](https://www.divine-pride.net/database/item/713/empty-bottle)
+* 5 [Jellopy](https://www.divine-pride.net/database/item/909/jellopy)
+* 1 [Carvão](https://www.divine-pride.net/database/item/1003/coal)
+* 3 [Cyfar](https://www.divine-pride.net/database/item/7053/cyfar)
+* 1 [Uva](https://www.divine-pride.net/database/item/514/grape)
+* 1 [Maçã Verde](https://www.divine-pride.net/database/item/619/)
+
+![image](https://github.com/user-attachments/assets/a44352dc-b8d3-44ce-98dd-69ee201126f1)
+
+4. Retorne ao **Soldado** para aprender a habilidade [Submissão](https://browiki.org/wiki/Submiss%C3%A3o)
 
 # Quest de Renascimento (Reborn)
 "Após uma vida de batalhas, um herói precisa repousar. 
