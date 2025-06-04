@@ -69,8 +69,6 @@ Ao realizar as Quests de Mudança de Classe, seu personagem receberá Bônus de 
 # Quests de Habilidades de Classe
 ## Espadachim e Evoluções
 ### Templário
-
-***
 **Submissão**
 
 1. Fale com **Ford** em **Geffen** (geffen 110/118)
